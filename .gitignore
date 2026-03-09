@@ -27,6 +27,9 @@ go.work.sum
 # env file
 .env
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# Common IDE folders
+.idea
+.vscode
+
+# Notes folder
+.notes

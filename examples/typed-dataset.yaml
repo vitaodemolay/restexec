@@ -1,0 +1,21 @@
+name: "Typed Dataset Example"
+version: "1"
+
+environments:
+  dev:
+    base_url: "https://jsonplaceholder.typicode.com"
+
+default_headers:
+  Content-Type: "application/json"
+
+steps:
+  # Pattern 1: full object as body via __item__ (dataset without wrapper)
+  - name: "Create field — full object via __item__"
+    method: POST
+    path: "/posts"
+    body: "{{__item__}}"
+
+  # Pattern 2: specific string field from dataset (works with or without wrapper)
+  - name: "Get field by string ID"
+    method: GET
+    path: "/posts/{{field_id}}"

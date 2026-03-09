@@ -1,0 +1,18 @@
+[
+  {
+    "field_id": "order_id",
+    "description": { "pt": "ID do pedido", "en": "Order ID" },
+    "type": "TEXT_FIELD",
+    "category": "AUTOMATIC",
+    "automatizable": true,
+    "props": { "required": false, "max_length": 50 }
+  },
+  {
+    "field_id": "customer_name",
+    "description": { "pt": "Nome do cliente", "en": "Customer name" },
+    "type": "TEXT_FIELD",
+    "category": "MANUAL",
+    "automatizable": false,
+    "props": { "required": true, "max_length": 120 }
+  }
+]

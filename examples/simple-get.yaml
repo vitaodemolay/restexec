@@ -1,0 +1,17 @@
+name: "Simple GET Example"
+version: "1"
+
+environments:
+  local:
+    base_url: "https://jsonplaceholder.typicode.com"
+
+default_headers:
+  Accept: "application/json"
+
+steps:
+  - name: "Get first post"
+    method: GET
+    path: "/posts/1"
+  - name: "Get first post comments"
+    method: GET
+    path: "/posts/1/comments"

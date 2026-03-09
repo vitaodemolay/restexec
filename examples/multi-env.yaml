@@ -1,0 +1,22 @@
+name: "Multi-Environment User Lookup"
+version: "1"
+
+environments:
+  dev:
+    base_url: "https://jsonplaceholder.typicode.com"
+  staging:
+    base_url: "https://jsonplaceholder.typicode.com"
+  prod:
+    base_url: "https://jsonplaceholder.typicode.com"
+
+default_headers:
+  Content-Type: "application/json"
+  Accept: "application/json"
+
+steps:
+  - name: "Get user by ID"
+    method: GET
+    path: "/users/{{user_id}}"
+  - name: "Get user posts"
+    method: GET
+    path: "/users/{{user_id}}/posts"
