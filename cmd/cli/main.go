@@ -12,7 +12,7 @@ import (
 	"github.com/vitaodemolay/restexec/internal/app"
 )
 
-var version = "dev"
+var version = "1.0.0"
 
 func main() {
 	envFlag := flag.String("env", "", "Environment to use (default: first defined)")
@@ -29,7 +29,7 @@ func main() {
 	flag.Parse()
 
 	if *versionFlag {
-		fmt.Printf("rest-api-exec %s\n", version)
+		fmt.Printf("restexec %s\n", version)
 		return
 	}
 
